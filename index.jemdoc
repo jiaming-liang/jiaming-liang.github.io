@@ -53,6 +53,7 @@ His primary research goal is to design, analyze and implement fast algorithms fo
 - Sampling Algorithms
 #- Foundation of Data Science
 == News
+- A new paper [https://arxiv.org/abs/2612.17706 "Dual Convergence Analysis of Wasserstein Variational Schemes via Hypercontractivity"].
 - The paper [https://openreview.net/pdf?id=v3S7acblMZ "Log-Averaged Mirror Prox for Fast, Large-Scale Optimal Transport in Linear Space"] has been published in NeurIPS 2026.
 - A new paper [https://arxiv.org/abs/2610.41251 "Stochastic Mirror Descent under Dependent Observations"].
 - A new paper [https://arxiv.org/abs/2610.36018 "Anchored Stein Variational Gradient Descent Algorithm for Non-smooth Sampling"].
