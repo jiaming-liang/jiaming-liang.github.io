@@ -45,16 +45,16 @@ This course primarily focuses on algorithms for large-scale optimization problem
 
 - First-order methods II: advanced topics
 -- Dual methods [./teaching/OPTML/Lec9_Dual_Methods.pdf \[notes\]]\n
-#-- Stochastic approximation [./teaching/OPTML/Lec10_Stochastic_Approximation.pdf \[notes\]]\n
+-- Stochastic approximation [./teaching/OPTML/Lec10_Stochastic_Approximation.pdf \[notes\]]\n
 #-- Smoothing techniques [./teaching/OPTML/Lec11_Smoothing_Techniques.pdf \[notes\]]\n
 #-- Augmented Lagrangian [./teaching/OPTML/Lec10_Augmented_Lagrangian.pdf \[notes\]]\n
 #-- Optimization in relative scale [./teaching/OPTML/Lec12_Optimization_in_Relative_Scale.pdf \[notes\]]\n
 #-- Randomized block coordinate descent [./teaching/OPTML/Lec13_Randomized_Block_Coordinate_Descent.pdf \[notes\]]\n
 #-- Universal method
 
-#- Selected topics in machine learning
-#-- Online optimization and games [./teaching/OPTML/Lec11_Online_Optimization_and_Games.pdf \[notes\]]\n
-#-- Reinforcement learning [./teaching/OPTML/Lec12_Reinforcement_Learning.pdf \[notes\]]\n
+- Selected topics in machine learning
+-- Online optimization and games [./teaching/OPTML/Lec11_Online_Optimization_and_Games.pdf \[notes\]]\n
+-- Reinforcement learning [./teaching/OPTML/Lec12_Reinforcement_Learning.pdf \[notes\]]\n
 #-- Quasi-Newton methods [./teaching/OPTML/Lec13_Quasi-Newton_Methods.pdf \[notes\]]\n
 #-- Distributed optimization
 #-- Manifold optimization
